@@ -1,5 +1,6 @@
 tmp
 output
 db/*
-.env
 sentinel
+config.bat
+node_modules
